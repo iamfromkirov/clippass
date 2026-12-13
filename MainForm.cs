@@ -4,7 +4,7 @@ namespace Esma;
 
 public sealed class MainForm : Form
 {
-    private const string TitleDefault = "ЕСМА";
+    private const string TitleDefault = "CLIPPASS";
     private const string TitleCopied = "✓ Скопировано";
     private const string TitleRefreshed = "✓ Обновлено";
     private const string RefreshItemLabel = "⟳ Обновить";
